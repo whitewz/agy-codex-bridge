@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist-test/
+.agy-codex-bridge/
+*.log

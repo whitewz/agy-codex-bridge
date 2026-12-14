@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="badgeBg" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0B2545" />
+    </linearGradient>
+    <linearGradient id="badgeRim" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="bridgeGrad" x1="68" y1="128" x2="188" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <!-- 10% 透明留白（26px 边距），深色渐变圆角底座 + 高对比描边确保亮/暗主题清晰可读 -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#badgeBg)" stroke="url(#badgeRim)" stroke-width="5" />
+
+  <!-- 上下双桥接弧线，象征 agy 与 codex 双向 MCP 通道 -->
+  <path d="M 86 100 C 110 72, 146 72, 170 100" stroke="url(#bridgeGrad)" stroke-width="9" stroke-linecap="round" />
+  <path d="M 170 156 C 146 184, 110 184, 86 156" stroke="url(#bridgeGrad)" stroke-width="9" stroke-linecap="round" opacity="0.85" />
+
+  <!-- 中央桥接节点 -->
+  <circle cx="128" cy="79" r="7" fill="#A78BFA" />
+  <circle cx="128" cy="177" r="7" fill="#38BDF8" />
+
+  <!-- 左侧：Antigravity 轨道节点 -->
+  <circle cx="80" cy="128" r="24" stroke="#38BDF8" stroke-width="8" fill="#0F172A" />
+  <circle cx="80" cy="128" r="9" fill="#7DD3FC" />
+
+  <!-- 右侧：Codex CLI 终端提示符 >_ -->
+  <path d="M 148 112 L 166 128 L 148 144" stroke="#34D399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="173" y1="144" x2="196" y2="144" stroke="#6EE7B7" stroke-width="10" stroke-linecap="round" />
+</svg>

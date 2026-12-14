@@ -1,0 +1,14 @@
+{
+  "name": "agy-codex-bridge",
+  "displayName": "Codex CLI Bridge",
+  "version": "1.0.0",
+  "author": "whitewz",
+  "repository": "https://github.com/whitewz/agy-codex-bridge",
+  "logo": "assets/logo.svg",
+  "description": "Connect Antigravity to the local Codex CLI via an MCP bridge with read-only defaults, async task tracking, session resume, and context-safe output clipping.",
+  "suggestedPrompts": [
+    "让 codex 只读核查当前仓库的未提交改动并按 P0/P1/P2 输出审查意见",
+    "异步派给 codex 跨仓库比对两个项目的接口契约差异",
+    "基于上次 codex 的 sessionId 继续追问第 2 条风险的具体修改方案"
+  ]
+}

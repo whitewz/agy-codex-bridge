@@ -1,0 +1,27 @@
+{
+  "name": "agy-codex-bridge",
+  "version": "1.0.0",
+  "description": "Local MCP bridge between Antigravity (agy) and Codex CLI with read-only defaults, async task lifecycle, session resume, and output clipping.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agy-codex-bridge": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
